@@ -1,3 +1,4 @@
+# checking for linting thats why i committing
 from flask import Flask, render_template
 app = Flask(__name__)
 
