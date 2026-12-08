@@ -1,1 +1,1 @@
-# github actions practical labs.
+# Github actions practical labs.
