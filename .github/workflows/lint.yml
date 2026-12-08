@@ -9,7 +9,7 @@ jobs:
   code:
     runs-on: ubuntu-latest
     steps:
-      - name: cloning the code
+      - name: checkout/clone the code
         uses: actions/checkout@v7
 
       - name: installing the ruff
