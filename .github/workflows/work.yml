@@ -1,0 +1,9 @@
+name: first-workflow
+on: 
+  workflow_dispatch
+jobs:
+  do-work:
+    runs-on: ubuntu-latest
+    steps:
+      - name: do your own work
+        run: echo 'hello world'
