@@ -1,0 +1,19 @@
+name: Auto-Linter
+
+on: 
+  push:
+    paths: '*.py'
+
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: cloning the code
+        uses: actions/checkout@v7
+
+      - name: installing the ruff
+        run: pip install ruff
+
+      - name: linting the code
+        run: ruff check .
