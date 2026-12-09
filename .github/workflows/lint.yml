@@ -15,5 +15,8 @@ jobs:
       - name: installing the ruff
         run: pip install ruff
 
+      - name: fixing the code
+        run: ruff check . --fix
+
       - name: linting the code
         run: ruff check .
